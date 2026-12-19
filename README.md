@@ -1,1 +1,1 @@
-hello welcome to my shop projec
+hello welcome to my shop project
